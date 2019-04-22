@@ -1,0 +1,1 @@
+[Hibernate Entity](https://howtodoinjava.com/hibernate/hibernate-entity-persistence-lifecycle-states/)
